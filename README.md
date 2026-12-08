@@ -2,6 +2,10 @@
 
 A lightweight, responsive web-based AI chat assistant powered by **Flask** and the **Groq API**. Includes conversation history management, Markdown rendering, input validation, and an automated `pytest` test suite.
 
+## 🚀 Live App
+
+👉 **[Click here to open the Live App](https://groq-chatbot-tau-one.vercel.app/)**
+
 ![Chatbot UI](image/chatbot-ui.png)
 
 ## Features
